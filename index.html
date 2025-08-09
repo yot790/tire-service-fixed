@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Шиномонтаж 24/7 в Уфе | Срочный ремонт колёс</title>
+  <style>
+    :root {
+      --primary: #ff5722;
+      --dark: #222;
+      --light: #f4f4f4;
+    }
+    body {
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      background: var(--light);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: white;
+      padding: 15px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      z-index: 100;
+      text-align: center;
+    }
+    h1 {
+      margin: 5px 0;
+      color: var(--dark);
+    }
+    .banner {
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://via.placeholder.com/1920x600?text=Профессиональный+шиномонтаж');
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+    }
+    .banner h2 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: var(--dark);
+    }
+    .menu {
+      display: flex;
+      gap: 20px;
+    }
+    .menu a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    .menu a:hover {
+      color: var(--primary);
+    }
+    .call-button {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 50px;
+      margin-top: 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    .call-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(255,87,34,0.4);
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h2 {
+      text-align: center;
+      color: var(--dark);
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    ul li {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 8px;
+      transition: all 0.3s;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .gallery img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    form input,
+    form textarea,
+    form button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    form textarea {
+      height: 100px;
+      resize: vertical;
+    }
+    form button {
+      background: var(--dark);
+      color: white;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    form button:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .cta-button {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 20px auto;
+      text-align: center;
+      transition: all 0.3s;
+    }
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(255,87,34,0.4);
+    }
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+        margin: 0 auto;
+      }
+      .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+      }
+      .menu.active {
+        display: flex;
+      }
+      .menu a {
+        padding: 10px;
+        text-align: center;
+      }
+      .banner {
+        padding: 60px 20px;
+      }
+      .banner h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Шиномонтаж 24/7</h1>
+    <p>Профессиональный грузовой и легковой шиномонтаж</p>
+    <nav>
+      <button class="menu-toggle">☰</button>
+      <div class="menu">
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Наши работы</a>
+        <a href="#contact">Запись</a>
+      </div>
+    </nav>
+    <a href="tel:+79931412123" class="call-button">📞 +7 (993)141-21-23</a>
+  </header>
+
+  <div class="banner">
+    <h2>Срочный шиномонтаж за 30 минут!</h2>
+    <p>Работаем круглосуточно без выходных</p>
+    <a href="#contact" class="cta-button">Онлайн-запись</a>
+  </div>
+
+  <section id="services">
+    <h2>Услуги и цены</h2>
+    <ul>
+      <li><span>Монтаж легковой шины</span> <strong>от 500₽</strong></li>
+      <li><span>Монтаж грузовой шины</span> <strong>от 1500₽</strong></li>
+      <li><span>Балансировка колёс</span> <strong>от 400₽</strong></li>
+      <li><span>Ремонт прокола</span> <strong>от 300₽</strong></li>
+      <li><span>Хранение колёс</span> <strong>от 1000₽/сезон</strong></li>
+    </ul>
+    <a href="#contact" class="cta-button">Записаться со скидкой 10%</a>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Наши работы</h2>
+    <img loading="lazy" src="https://via.placeholder.com/500x300?text=Грузовой+шиномонтаж" alt="Грузовой шиномонтаж">
+    <img loading="lazy" src="https://via.placeholder.com/500x300?text=Легковой+шиномонтаж" alt="Легковой шиномонтаж">
+    <img loading="lazy" src="https://via.placeholder.com/500x300?text=Балансировка" alt="Балансировка колёс">
+    <img loading="lazy" src="https://via.placeholder.com/500x300?text=Ремонт+прокола" alt="Ремонт прокола">
+  </section>
+
+  <section id="contact">
+    <h2>Онлайн-запись</h2>
+    <form action="mailto:tigr.777.777.777@mail.ru" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" pattern="[\+]\d{1}\s[\(]\d{3}[\)]\s\d{3}[\-]\d{2}[\-]\d{2}" required>
+      <textarea name="message" placeholder="Укажите марку авто и нужные услуги"></textarea>
+      <button type="submit">Отправить заявку</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2023 Шиномонтаж 24/7 | УФА, ул. пр.октября, 12</p>
+    <p>Круглосуточно: <a href="tel:+79991234567" style="color: var(--primary);">+7 (993) 141-21-23</a></p>
+  </footer>
+
+  <script>
+    // Мобильное меню
+    document.querySelector('.menu-toggle').addEventListener('click', () => {
+      document.querySelector('.menu').classList.toggle('active');
+    });
+
+    // Плавная прокрутка
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
